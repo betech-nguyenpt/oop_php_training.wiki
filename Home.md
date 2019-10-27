@@ -12,33 +12,35 @@
 * Toán tử ép kiểu
 * Hằng có kiểu
 * Kiểu dữ liệu
-* Function
-	Biến tham chiếu
-	Truyền giá trị cho hàm theo tham chiếu
-	Hàm trả về các tham chiếu
-	Đối có giá trị mặc định
-	Định nghĩa chồng các hàm (Overloading)
-	Định nghĩa chồng các toán tử
+* Function - Biến tham chiếu
+* Function - Truyền giá trị cho hàm theo tham chiếu
+* Function - Hàm trả về các tham chiếu
+* Function - Đối có giá trị mặc định
+* Function - Định nghĩa chồng các hàm (Overloading)
+* Function - Định nghĩa chồng các toán tử
 
 [3. Class (Tính đóng gói - Encapsulation in OOP)](https://github.com/betech-nguyenpt/oop_php_training/wiki/3.-Class-(T%C3%ADnh-đóng-gói---Encapsulation-in-OOP))
 
-	Định nghĩa lớp
-	Biến, mảng đối tượng
-	Con trỏ đối tượng
-	Đối của phương thức, con trỏ this
-	Nói thêm về kiểu phương thức và kiểu đối của phương thức
-	Phạm vi truy xuất
-	Các phương thức toán tử
-4. Hàm tạo, hàm huỷ và các vấn đề liên quan	
-	Hàm tạo (Constructor)
-	Lớp không có hàm tạo và hàm tạo mặc định
-	Hàm tạo sao chép (copy constructor)
-	Hàm huỷ (Destructor)
-	Toán tử gán
-	Hàm tạo và đối tượng thành phần
-	Các thành phần tĩnh
-	Mảng đối tượng
-	Cấp phát bộ nhớ cho đối tượng
+* Định nghĩa lớp
+* Biến, mảng đối tượng
+* Con trỏ đối tượng
+* Đối của phương thức, con trỏ this
+* Nói thêm về kiểu phương thức và kiểu đối của phương thức
+* Phạm vi truy xuất
+* Các phương thức toán tử
+
+[4. Hàm tạo, hàm huỷ và các vấn đề liên quan](https://github.com/betech-nguyenpt/oop_php_training/wiki/4.-Hàm-tạo,-hàm-huỷ-và-các-vấn-đề-liên-quan)
+	
+* Hàm tạo (Constructor)
+* Lớp không có hàm tạo và hàm tạo mặc định
+* Hàm tạo sao chép (copy constructor)
+* Hàm huỷ (Destructor)
+* Toán tử gán
+* Hàm tạo và đối tượng thành phần
+* Các thành phần tĩnh
+* Mảng đối tượng
+* Cấp phát bộ nhớ cho đối tượng
+
 5. Dẫn xuất và thừa kế (Tính kế thừa - Inheritance in OOP)	
 	Sự dẫn xuất và tính thừa kế
 	Hàm tạo, hàm huỷ đối với tính thừa kế
