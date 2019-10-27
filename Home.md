@@ -1,7 +1,9 @@
 Dưới đây là nội dung chương trình học Lập trình hướng đối tượng với ngôn ngữ PHP	
-1. Lập trình cấu trúc và lập trình hướng đối tượng	
-	Phương pháp lập trình cấu trúc
-	Phương pháp lập trình hướng đối tượng
+[1. Lập trình cấu trúc và lập trình hướng đối tượng](https://github.com/betech-nguyenpt/oop_php_training/wiki/1.-Programming-method)
+	
+* Phương pháp lập trình cấu trúc
+* Phương pháp lập trình hướng đối tượng
+
 2. Cơ bản PHP	
 	Viết các dòng chú thích (comment)
 	Khai báo biến
