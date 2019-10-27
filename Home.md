@@ -6,21 +6,22 @@
 * Phương pháp lập trình hướng đối tượng
 
 [2. Cơ bản PHP](https://github.com/betech-nguyenpt/oop_php_training/wiki/2.-Cơ-bản-PHP)
-Viết các dòng chú thích (comment)
 
+* Viết các dòng chú thích (comment)
 * Khai báo biến
 * Toán tử ép kiểu
 * Hằng có kiểu
 * Kiểu dữ liệu
 * Function
-		Biến tham chiếu
-		Truyền giá trị cho hàm theo tham chiếu
-		Hàm trả về các tham chiếu
-		Đối có giá trị mặc định
-		Định nghĩa chồng các hàm (Overloading)
-		Định nghĩa chồng các toán tử
+	Biến tham chiếu
+	Truyền giá trị cho hàm theo tham chiếu
+	Hàm trả về các tham chiếu
+	Đối có giá trị mặc định
+	Định nghĩa chồng các hàm (Overloading)
+	Định nghĩa chồng các toán tử
 
-3. Class (Tính đóng gói - Encapsulation in OOP)	
+[3. Class (Tính đóng gói - Encapsulation in OOP)](https://github.com/betech-nguyenpt/oop_php_training/wiki/3.-Class-(T%C3%ADnh-đóng-gói---Encapsulation-in-OOP))
+
 	Định nghĩa lớp
 	Biến, mảng đối tượng
 	Con trỏ đối tượng
