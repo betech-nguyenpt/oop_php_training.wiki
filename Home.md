@@ -41,29 +41,36 @@
 * Mảng đối tượng
 * Cấp phát bộ nhớ cho đối tượng
 
-5. Dẫn xuất và thừa kế (Tính kế thừa - Inheritance in OOP)	
-	Sự dẫn xuất và tính thừa kế
-	Hàm tạo, hàm huỷ đối với tính thừa kế
-	Phạm vi truy nhập đến các thành phần của lớp cơ sở
-	Thừa kế nhiều mức và sự trùng tên
-	Các lớp cơ sở ảo
-	Một số ví dụ về hàm tạo, hàm huỷ trong thừa kế nhiều mức
-	Toán tử gán của lớp dẫn xuất
-	Hàm tạo sao chép của lớp dẫn xuất
-	Phát triển, hoàn thiện chương trình
-	Bổ sung, nâng cấp chương trình
-	Từ khái quát đến cụ thể
-	Toàn thể và bộ phận
-6. Tương ứng bội và phương thức ảo (Tính đa hình - Polymorphism in OOP)	
-	Phương thức tĩnh
-	Sự hạn chế của phương thức tĩnh
-	Phương thức ảo và tương ứng bội
-	Lớp cơ sở trừu tượng (Tính trừu tượng - Abstraction in OOP)
-	Sử dụng tương ứng bội và phương thức ảo
-	Xử lý các thuật toán khác nhau
-7. Tìm hiểu về bộ nhớ	
-8. Cấu trúc dữ liệu và Giải thuật	
-	Các lớp ngăn xếp và hàng đợi
-	Danh sách liên kết
-	Giải thuật sắp xếp
-9. Thứ tự ưu tiên của các phép toán	
+[5. Dẫn xuất và thừa kế (Tính kế thừa - Inheritance in OOP)](https://github.com/betech-nguyenpt/oop_php_training/wiki/5.-Dẫn-xuất-và-thừa-kế-(T%C3%ADnh-kế-thừa---Inheritance-in-OOP))
+	
+* Sự dẫn xuất và tính thừa kế
+* Hàm tạo, hàm huỷ đối với tính thừa kế
+* Phạm vi truy nhập đến các thành phần của lớp cơ sở
+* Thừa kế nhiều mức và sự trùng tên
+* Các lớp cơ sở ảo
+* Một số ví dụ về hàm tạo, hàm huỷ trong thừa kế nhiều mức
+* Toán tử gán của lớp dẫn xuất
+* Hàm tạo sao chép của lớp dẫn xuất
+* Phát triển, hoàn thiện chương trình
+* Bổ sung, nâng cấp chương trình
+* Từ khái quát đến cụ thể
+* Toàn thể và bộ phận
+
+[6. Tương ứng bội và phương thức ảo (Tính đa hình - Polymorphism in OOP)](https://github.com/betech-nguyenpt/oop_php_training/wiki/6.-Tương-ứng-bội-và-phương-thức-ảo-(T%C3%ADnh-đa-hình---Polymorphism-in-OOP))
+
+* Phương thức tĩnh
+* Sự hạn chế của phương thức tĩnh
+* Phương thức ảo và tương ứng bội
+* Lớp cơ sở trừu tượng (Tính trừu tượng - Abstraction in OOP)
+* Sử dụng tương ứng bội và phương thức ảo
+* Xử lý các thuật toán khác nhau
+
+[7. Tìm hiểu về bộ nhớ](https://github.com/betech-nguyenpt/oop_php_training/wiki/7.-Tìm-hiểu-về-bộ-nhớ)
+
+[8. Cấu trúc dữ liệu và Giải thuật](https://github.com/betech-nguyenpt/oop_php_training/wiki/8.-Cấu-trúc-dữ-liệu-và-Giải-thuật)
+
+* Các lớp ngăn xếp và hàng đợi
+* Danh sách liên kết
+* Giải thuật sắp xếp
+
+[9. Thứ tự ưu tiên của các phép toán](https://github.com/betech-nguyenpt/oop_php_training/wiki/9.-Thứ-tự-ưu-tiên-của-các-phép-toán)
