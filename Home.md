@@ -1,22 +1,25 @@
-Dưới đây là nội dung chương trình học Lập trình hướng đối tượng với ngôn ngữ PHP	
+# Dưới đây là nội dung chương trình học Lập trình hướng đối tượng với ngôn ngữ PHP
+	
 [1. Lập trình cấu trúc và lập trình hướng đối tượng](https://github.com/betech-nguyenpt/oop_php_training/wiki/1.-Programming-method)
 	
 * Phương pháp lập trình cấu trúc
 * Phương pháp lập trình hướng đối tượng
 
-2. Cơ bản PHP	
-	Viết các dòng chú thích (comment)
-	Khai báo biến
-	Toán tử ép kiểu
-	Hằng có kiểu
-	Kiểu dữ liệu
-	Function
+[2. Cơ bản PHP](https://github.com/betech-nguyenpt/oop_php_training/wiki/2.-Cơ-bản-PHP)
+Viết các dòng chú thích (comment)
+
+* Khai báo biến
+* Toán tử ép kiểu
+* Hằng có kiểu
+* Kiểu dữ liệu
+* Function
 		Biến tham chiếu
 		Truyền giá trị cho hàm theo tham chiếu
 		Hàm trả về các tham chiếu
 		Đối có giá trị mặc định
 		Định nghĩa chồng các hàm (Overloading)
 		Định nghĩa chồng các toán tử
+
 3. Class (Tính đóng gói - Encapsulation in OOP)	
 	Định nghĩa lớp
 	Biến, mảng đối tượng
