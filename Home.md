@@ -74,3 +74,17 @@
 * Giải thuật sắp xếp
 
 [9. Thứ tự ưu tiên của các phép toán](https://github.com/betech-nguyenpt/oop_php_training/wiki/9.-Thứ-tự-ưu-tiên-của-các-phép-toán)
+
+# Thực hành
+## Buổi 1:
+- Clone Repository
+- Tạo SSH key Github
+- Sửa code -> Commit -> Push -> Pull
+- Tạo Pull request -> Merge
+
+## Buổi 2:
+- Khởi tạo project với Yii2 framework
+- Giải thích cấu trúc dự án
+- Tạo bảng dữ liệu người dùng
+   + Migration
+   + CRUD
