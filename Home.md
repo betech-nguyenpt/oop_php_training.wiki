@@ -88,3 +88,9 @@
 - Tạo bảng dữ liệu người dùng
    + Migration
    + CRUD
+
+## Buổi 3:
+- Cho phép người dùng Đăng nhập bằng dữ liệu trong table users:
+   + Đăng nhập bằng mật khẩu
+   + Mã hoá mật khẩu
+   + Mã hoá mật khẩu cấp độ 2
