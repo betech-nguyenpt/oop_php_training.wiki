@@ -10,11 +10,11 @@ Example: `git@github.com:bisync/member-board.git`
    $ git clone git@github.com:bisync/member-board.git -b main
 ```
 
-## Tạo SSH key Github
-### SSH Key là gì?
-https://wiki.tino.org/ssh-key-la-gi/
+## Create SSH key Github
+### What's SSH Key?
+   https://jumpcloud.com/blog/what-are-ssh-keys
 
-### Open Terminal and run commands
+### Open Terminal and run commands to create private-public keys
 ```bash
 $ ssh-keygen
 Generating public/private rsa key pair.
