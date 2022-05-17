@@ -1,3 +1,5 @@
+# The only way to become a clever programmer is to: Practice. Practice. Practice. Code. Code. Code !
+
 ## Buổi 1:
 - Clone Repository
 - Tạo SSH key Github
