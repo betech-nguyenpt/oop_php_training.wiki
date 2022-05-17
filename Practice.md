@@ -1,6 +1,6 @@
 # The only way to become a clever programmer is to: Practice. Practice. Practice. Code. Code. Code !
 
-## Buổi 1:
+## Buổi 1: https://github.com/betech-nguyenpt/oop_php_training/wiki/Practice---Day-1
 - Clone Repository
 - Tạo SSH key Github
 - Sửa code -> Commit -> Push -> Pull
