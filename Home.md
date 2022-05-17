@@ -4,6 +4,9 @@ No. | Name | Refer
 ------------ | ------------- | -------------
   1 | OOP | https://github.com/betech-nguyenpt/oop_php_training/wiki/Object-Oriented-Programming
   2 | Practice | https://github.com/betech-nguyenpt/oop_php_training/wiki/Practice
+  3 | HTML | https://www.w3schools.com/html/default.asp
+  4 | CSS | https://www.w3schools.com/css/default.asp
+  5 | Javascript| https://www.w3schools.com/js/default.asp
 
 ## Skill level
 
