@@ -53,5 +53,39 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCw91ZnWH2WXjjgviXUUNLzkacDKetCQPjQ9DWnnmp3
 
 ![image](https://user-images.githubusercontent.com/48231137/168779819-daf80a40-5497-441b-8b24-e4987707c83c.png)
 
-## Sửa code -> Commit -> Push -> Pull
+## Coding
+### Start VS Code
+Assum you have a repository cloned in `D:\Source\member-board`
+
+```bash
+# Redirect into repository directory
+$ cd D:\Source\member-board
+# Start SSH-agent service
+$ start-ssh-agent
+# Open VS Code
+$ code
+```
+
+### Commit code
+After you edit source code, changed files will be appeared at Source Control panel:
+
+![image](https://user-images.githubusercontent.com/48231137/168783085-2f288e2b-3807-4666-b8fc-6322e7b30335.png)
+
+Click button **Stage All Changes** to prepare commit:
+
+![image](https://user-images.githubusercontent.com/48231137/168783683-d2815199-4db1-41d7-81dd-3361ec94a0bd.png)
+
+Files will be committed stay under **Staged Changes** menu:
+
+![image](https://user-images.githubusercontent.com/48231137/168783951-6ee1fa32-7b7b-4d9f-9e65-1cdc0822469d.png)
+
+Input comment content and click Commit button:
+
+![image](https://user-images.githubusercontent.com/48231137/168784274-fb0fb6be-0258-4822-9758-740d866fa0f2.png)
+
+After code was committed, click Sync button to synchronize with github.com:
+
+![image](https://user-images.githubusercontent.com/48231137/168784444-c85c8855-8068-4ce6-9d85-bc82cec157f0.png)
+
+
 ## Tạo Pull request -> Merge
