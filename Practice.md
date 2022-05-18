@@ -2,9 +2,9 @@
 
 ## Practice Day 1
 - Clone Repository
-- Tạo SSH key Github
-- Sửa code -> Commit -> Push -> Pull
-- Tạo Pull request -> Merge
+- Create SSH key Github
+- Coding
+- Create Pull request -> Merge
 
 [Read more](https://github.com/betech-nguyenpt/oop_php_training/wiki/Practice---Day-1)
 
