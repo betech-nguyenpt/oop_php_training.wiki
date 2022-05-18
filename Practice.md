@@ -20,3 +20,9 @@
    + Đăng nhập bằng mật khẩu
    + Mã hoá mật khẩu
    + Mã hoá mật khẩu cấp độ 2
+
+## Practice Day 4
+- Introduce laravel framework
+- Clone member-board-training repository
+- Project structure
+- Authentication
