@@ -26,3 +26,9 @@
 - Clone member-board-training repository
 - Project structure
 - Authentication
+
+## Practice Day 5/6/7
+- HTML practice
+- CSS practice
+- Blade practice
+- Javascript practice
